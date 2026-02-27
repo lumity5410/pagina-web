@@ -1,0 +1,32 @@
+body {
+    background-color: chocolate;
+}
+
+h1 {
+    font-size: 45px;
+    margin: 2%;
+    text-align: center;
+}
+
+#button_registrar {
+    text-align: center;
+}
+label, input {
+    position: relative;
+    left: 43%;
+    font-size: 17px;
+}
+
+button {
+    background-color: black;
+    color: aliceblue;
+    font-size: 20px;
+    border-radius: 10px;
+    padding: 7px;
+    margin: 1%;
+    border: 2px solid white;
+}
+
+#link_home {
+    text-align: center;
+}

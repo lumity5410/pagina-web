@@ -1,0 +1,22 @@
+body{
+    background-color: brown;
+}
+
+p{
+    text-align: center;
+    border: 40%;
+}
+
+img {
+  display: block;
+  margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+}
+
+div {
+    text-align: center;
+}
+

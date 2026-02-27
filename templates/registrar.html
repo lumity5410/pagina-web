@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="/static/js/appregistrar.js"></script>
+    <link rel="stylesheet" href="/static/css/styleregistrar.css">
+</head>
+<body>
+    <h1> Registrar carro </h1>
+    <form method="post" action="/registrar_carro">
+        <label> Modelo </label> <div> <input type="number" name="modelo"> </div> <br>
+        <label> Serie </label> <div> <input type="text" name="serie"> </div> <br>
+        <label> Marca </label> <div> <input type="text" name="marca"> </div> <br>
+        <label> Color </label>  <div> <input type="text" name="color"></div> <br>
+        <label> Valor </label>  <div> <input type="number" name="valor"> </div> <br>
+        <div id="button_registrar"> <button> Registrar</button> </div>
+    </form>    
+    <div id="link_home"> <a href="/"> Volver a inicio </a> </div>
+</body>
+</html>
